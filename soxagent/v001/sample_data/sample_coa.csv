@@ -1,0 +1,26 @@
+account_number,account_name,account_type,normal_balance,account_group,last_activity_date,usage_frequency
+100100,Cash - Operating,Asset,Debit,Cash and Equivalents,2026-02-28,High
+120100,Accounts Receivable,Asset,Debit,Receivables,2026-02-28,High
+160100,Prepaid Insurance,Asset,Debit,Prepaid Expenses,2026-02-28,Medium
+170100,Accumulated Depreciation,Asset,Credit,Fixed Assets,2026-02-28,Medium
+200100,Accounts Payable,Liability,Credit,Current Liabilities,2026-02-28,High
+200200,Accrued Payroll,Liability,Credit,Current Liabilities,2026-02-28,High
+200300,Accrued Expenses,Liability,Credit,Current Liabilities,2026-02-28,Medium
+230100,Interest Payable,Liability,Credit,Current Liabilities,2026-02-28,Medium
+410100,Product Revenue,Revenue,Credit,Revenue,2026-02-28,High
+410200,Service Revenue,Revenue,Credit,Revenue,2026-02-28,High
+510100,Office Supplies,Expense,Debit,Operating Expenses,2026-02-28,High
+510200,Computer Equipment,Expense,Debit,Operating Expenses,2026-02-28,Medium
+510300,Maintenance Supplies,Expense,Debit,Operating Expenses,2026-02-28,Medium
+520100,Travel Expense,Expense,Debit,Operating Expenses,2026-02-28,Medium
+530100,Rent Expense,Expense,Debit,Operating Expenses,2026-02-28,Medium
+540100,Professional Fees,Expense,Debit,Operating Expenses,2026-02-28,Medium
+540200,Legal Fees,Expense,Debit,Operating Expenses,2025-12-31,Low
+610100,Salaries Expense,Expense,Debit,Payroll,2026-02-28,High
+610200,Bonus Expense,Expense,Debit,Payroll,2026-02-28,Medium
+620100,Insurance Expense,Expense,Debit,Operating Expenses,2025-12-31,Low
+630100,Utilities Expense,Expense,Debit,Operating Expenses,2026-02-28,Medium
+710100,Depreciation Expense,Expense,Debit,Depreciation,2026-02-28,Medium
+720100,Interest Expense,Expense,Debit,Interest,2026-02-28,Medium
+799900,Miscellaneous Other Expense,Expense,Debit,Other,2025-06-30,Dormant
+999100,Suspense Account,Asset,Debit,Suspense,2025-09-30,Dormant

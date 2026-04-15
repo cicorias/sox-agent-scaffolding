@@ -1,0 +1,9 @@
+user_id,user_name,role,max_approval_amount,authorized_accounts,delegation_flag,delegated_from
+AGARCIA,Ana Garcia,Staff Accountant,5000,510|520|200|120|410,false,
+BJONES,Brian Jones,Senior Accountant,25000,ALL,false,
+CLEE,Christine Lee,Staff Accountant,5000,510|520|540|620|200,false,
+DKIM,Daniel Kim,VP Sales,10000,410|510,false,
+MWILSON,Maria Wilson,Controller,500000,ALL,false,
+TPATEL,Tara Patel,IT Administrator,0,,false,
+RJOHNSON,Robert Johnson,HR Manager,0,,false,
+SYSTEM,System Automation,System,999999999,ALL,false,
